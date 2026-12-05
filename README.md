@@ -134,7 +134,7 @@ Run the full verification build:
 mvn verify
 ```
 
-This runs the JUnit 5 test suite and generates a JaCoCo coverage report at
+This runs the JUnit 6 test suite and generates a JaCoCo coverage report at
 `target/site/jacoco/index.html`.
 
 For a clean build:
