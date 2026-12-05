@@ -7,7 +7,7 @@ source code at runtime. Production code is under
 `src/main/java/com/raulgomis/djc`, and tests are under the matching package in
 `src/test/java`.
 
-The project targets Java 17 bytecode and uses Maven, JUnit 5, and JaCoCo.
+The project targets Java 17 bytecode and uses Maven, JUnit 6, and JaCoCo.
 
 ## Build and verification
 
